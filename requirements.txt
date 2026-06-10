@@ -1,0 +1,9 @@
+moviepy==1.0.3
+google-api-python-client==2.83.0
+google-auth-oauthlib==1.0.0
+google-cloud-texttospeech==2.14.2
+gTTS==2.4.6
+requests==2.31.0
+pydub==0.25.1
+tqdm==4.66.1
+Pillow==10.0.0
