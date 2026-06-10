@@ -1,0 +1,14 @@
+# Ignore credentials, virtualenv and temporary files
+venv/
+.env
+*.pyc
+__pycache__/
+*.db
+*.sqlite
+client_secrets.json
+youtube_credentials.json
+*service-account*.json
+assets/
+tmp_*.png
+tmp_*.mp3
+shorts_output.mp4
